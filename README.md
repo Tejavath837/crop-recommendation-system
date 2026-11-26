@@ -65,7 +65,7 @@ and better recall on harder-to-distinguish crops (jute, lentil).
 
 **1. Clone the repo**
 ```bash
-git clone https://github.com/<YOUR USERNAME>/crop-recommendation-system
+git clone https://github.com/Tejavath837/crop-recommendation-system
 cd crop-recommendation-system
 ```
 
